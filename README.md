@@ -483,6 +483,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SSubha16/-LeetCode-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/SSubha16/-LeetCode-/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0199-binary-tree-right-side-view](https://github.com/SSubha16/-LeetCode-/tree/master/0199-binary-tree-right-side-view) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SSubha16/-LeetCode-/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
@@ -504,6 +505,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/SSubha16/-LeetCode-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/SSubha16/-LeetCode-/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0130-surrounded-regions](https://github.com/SSubha16/-LeetCode-/tree/master/0130-surrounded-regions) |
+| [0199-binary-tree-right-side-view](https://github.com/SSubha16/-LeetCode-/tree/master/0199-binary-tree-right-side-view) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/SSubha16/-LeetCode-/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
@@ -535,6 +537,7 @@
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/SSubha16/-LeetCode-/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/SSubha16/-LeetCode-/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0199-binary-tree-right-side-view](https://github.com/SSubha16/-LeetCode-/tree/master/0199-binary-tree-right-side-view) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SSubha16/-LeetCode-/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Union-Find
 |  |
@@ -568,6 +571,7 @@
 | [0126-word-ladder-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/SSubha16/-LeetCode-/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/SSubha16/-LeetCode-/tree/master/0130-surrounded-regions) |
+| [0199-binary-tree-right-side-view](https://github.com/SSubha16/-LeetCode-/tree/master/0199-binary-tree-right-side-view) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1559-detect-cycles-in-2d-grid) |
 ## Quicksort
