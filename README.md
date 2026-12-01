@@ -67,6 +67,7 @@
 | [0131-palindrome-partitioning](https://github.com/SSubha16/-LeetCode-/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/SSubha16/-LeetCode-/tree/master/0168-excel-sheet-column-title) |
 | [0657-robot-return-to-origin](https://github.com/SSubha16/-LeetCode-/tree/master/0657-robot-return-to-origin) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/SSubha16/-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/SSubha16/-LeetCode-/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/SSubha16/-LeetCode-/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/SSubha16/-LeetCode-/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
@@ -291,6 +292,7 @@
 | [0045-jump-game-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/SSubha16/-LeetCode-/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/SSubha16/-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/SSubha16/-LeetCode-/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SSubha16/-LeetCode-/tree/master/2091-removing-minimum-and-maximum-from-array) |
 ## Trie
@@ -557,6 +559,7 @@
 ## Counting
 |  |
 | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/SSubha16/-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2833-furthest-point-from-origin](https://github.com/SSubha16/-LeetCode-/tree/master/2833-furthest-point-from-origin) |
 ## Breadth-First Search
 |  |
