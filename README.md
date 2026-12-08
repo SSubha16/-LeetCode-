@@ -141,6 +141,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/SSubha16/-LeetCode-/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/SSubha16/-LeetCode-/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/SSubha16/-LeetCode-/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/SSubha16/-LeetCode-/tree/master/0135-candy) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SSubha16/-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/SSubha16/-LeetCode-/tree/master/0704-binary-search) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -297,6 +298,7 @@
 | [0055-jump-game](https://github.com/SSubha16/-LeetCode-/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/SSubha16/-LeetCode-/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/SSubha16/-LeetCode-/tree/master/0135-candy) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/SSubha16/-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/SSubha16/-LeetCode-/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SSubha16/-LeetCode-/tree/master/2091-removing-minimum-and-maximum-from-array) |
