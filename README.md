@@ -24,6 +24,7 @@
 | [0133-clone-graph](https://github.com/SSubha16/-LeetCode-/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/SSubha16/-LeetCode-/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [2615-sum-of-distances](https://github.com/SSubha16/-LeetCode-/tree/master/2615-sum-of-distances) |
 | [3483-unique-3-digit-even-numbers](https://github.com/SSubha16/-LeetCode-/tree/master/3483-unique-3-digit-even-numbers) |
 | [3488-closest-equal-element-queries](https://github.com/SSubha16/-LeetCode-/tree/master/3488-closest-equal-element-queries) |
@@ -70,6 +71,7 @@
 | [0131-palindrome-partitioning](https://github.com/SSubha16/-LeetCode-/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [0168-excel-sheet-column-title](https://github.com/SSubha16/-LeetCode-/tree/master/0168-excel-sheet-column-title) |
 | [0657-robot-return-to-origin](https://github.com/SSubha16/-LeetCode-/tree/master/0657-robot-return-to-origin) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/SSubha16/-LeetCode-/tree/master/1221-split-a-string-in-balanced-strings) |
@@ -148,6 +150,7 @@
 | [0136-single-number](https://github.com/SSubha16/-LeetCode-/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SSubha16/-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/SSubha16/-LeetCode-/tree/master/0704-binary-search) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -254,6 +257,7 @@
 | [0131-palindrome-partitioning](https://github.com/SSubha16/-LeetCode-/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/SSubha16/-LeetCode-/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [2463-minimum-total-distance-traveled](https://github.com/SSubha16/-LeetCode-/tree/master/2463-minimum-total-distance-traveled) |
 ## Manacher
@@ -314,6 +318,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SSubha16/-LeetCode-/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/SSubha16/-LeetCode-/tree/master/2452-words-within-two-edits-of-dictionary) |
 ## Sorting
 |  |
@@ -469,6 +474,7 @@
 | [0113-path-sum-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/SSubha16/-LeetCode-/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 ## Algorithm X
 |  |
 | ------- |
@@ -614,6 +620,7 @@
 | ------- |
 | [0070-climbing-stairs](https://github.com/SSubha16/-LeetCode-/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 ## Bubble Sort
 |  |
 | ------- |
