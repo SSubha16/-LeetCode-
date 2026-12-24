@@ -338,6 +338,7 @@
 | [0056-merge-intervals](https://github.com/SSubha16/-LeetCode-/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/SSubha16/-LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SSubha16/-LeetCode-/tree/master/0088-merge-sorted-array) |
+| [0147-insertion-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0147-insertion-sort-list) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/SSubha16/-LeetCode-/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2463-minimum-total-distance-traveled](https://github.com/SSubha16/-LeetCode-/tree/master/2463-minimum-total-distance-traveled) |
 ## Simulation
@@ -372,6 +373,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/SSubha16/-LeetCode-/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/SSubha16/-LeetCode-/tree/master/0146-lru-cache) |
+| [0147-insertion-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0147-insertion-sort-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
