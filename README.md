@@ -201,6 +201,7 @@
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/SSubha16/-LeetCode-/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/SSubha16/-LeetCode-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/SSubha16/-LeetCode-/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0148-sort-list) |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/SSubha16/-LeetCode-/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3655-xor-after-range-multiplication-queries-ii](https://github.com/SSubha16/-LeetCode-/tree/master/3655-xor-after-range-multiplication-queries-ii) |
 ## Two Pointers
@@ -227,6 +228,7 @@
 | [0141-linked-list-cycle](https://github.com/SSubha16/-LeetCode-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/SSubha16/-LeetCode-/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SSubha16/-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/SSubha16/-LeetCode-/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 ## Dynamic Programming
@@ -339,6 +341,7 @@
 | [0075-sort-colors](https://github.com/SSubha16/-LeetCode-/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SSubha16/-LeetCode-/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0148-sort-list) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/SSubha16/-LeetCode-/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2463-minimum-total-distance-traveled](https://github.com/SSubha16/-LeetCode-/tree/master/2463-minimum-total-distance-traveled) |
 ## Simulation
@@ -374,6 +377,7 @@
 | [0143-reorder-list](https://github.com/SSubha16/-LeetCode-/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/SSubha16/-LeetCode-/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0148-sort-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -382,6 +386,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SSubha16/-LeetCode-/tree/master/0023-merge-k-sorted-lists) |
+| [0148-sort-list](https://github.com/SSubha16/-LeetCode-/tree/master/0148-sort-list) |
 ## Tournament Sort
 |  |
 | ------- |
