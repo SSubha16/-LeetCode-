@@ -156,6 +156,7 @@
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/SSubha16/-LeetCode-/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/SSubha16/-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SSubha16/-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/SSubha16/-LeetCode-/tree/master/0704-binary-search) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -294,6 +295,7 @@
 | [0089-gray-code](https://github.com/SSubha16/-LeetCode-/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/SSubha16/-LeetCode-/tree/master/0096-unique-binary-search-trees) |
 | [0149-max-points-on-a-line](https://github.com/SSubha16/-LeetCode-/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/SSubha16/-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0168-excel-sheet-column-title](https://github.com/SSubha16/-LeetCode-/tree/master/0168-excel-sheet-column-title) |
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/SSubha16/-LeetCode-/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/SSubha16/-LeetCode-/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -424,6 +426,7 @@
 | [0143-reorder-list](https://github.com/SSubha16/-LeetCode-/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/SSubha16/-LeetCode-/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/SSubha16/-LeetCode-/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/SSubha16/-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Monotonic Stack
 |  |
 | ------- |
