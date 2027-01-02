@@ -158,6 +158,7 @@
 | [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/SSubha16/-LeetCode-/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SSubha16/-LeetCode-/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/SSubha16/-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SSubha16/-LeetCode-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0704-binary-search](https://github.com/SSubha16/-LeetCode-/tree/master/0704-binary-search) |
 | [1391-check-if-there-is-a-valid-path-in-a-grid](https://github.com/SSubha16/-LeetCode-/tree/master/1391-check-if-there-is-a-valid-path-in-a-grid) |
@@ -271,6 +272,7 @@
 | [0132-palindrome-partitioning-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0132-palindrome-partitioning-ii) |
 | [0139-word-break](https://github.com/SSubha16/-LeetCode-/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/SSubha16/-LeetCode-/tree/master/0140-word-break-ii) |
+| [0152-maximum-product-subarray](https://github.com/SSubha16/-LeetCode-/tree/master/0152-maximum-product-subarray) |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/SSubha16/-LeetCode-/tree/master/1320-minimum-distance-to-type-a-word-using-two-fingers) |
 | [2463-minimum-total-distance-traveled](https://github.com/SSubha16/-LeetCode-/tree/master/2463-minimum-total-distance-traveled) |
 ## Manacher
